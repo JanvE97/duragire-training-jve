@@ -1,0 +1,5 @@
+services:
+  web:
+    image: ghcr.io/janve97/duragire-training-jve:v1.0.0
+    ports:
+      - "8000:8000"
