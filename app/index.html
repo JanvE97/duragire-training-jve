@@ -1,7 +1,10 @@
 <!doctype html>
 <html>
 <head><meta charset="utf-8"><title>Training</title></head>
-<body style="font-family:sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:#0d1117;color:#fff">
-  <h1>{{ message }}</h1>
+<body style="font-family:sans-serif;display:flex;flex-direction:column;align-items:center;min-height:100vh;margin:0;padding:2rem;box-sizing:border-box;background:#0d1117;color:#fff">
+  <h1>{{ welcome }}</h1>
+  <ul style="font-size:1.25rem;line-height:1.8">
+    {{ messages }}
+  </ul>
 </body>
 </html>
